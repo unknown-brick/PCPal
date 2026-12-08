@@ -35,9 +35,9 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 - Git & GitHub
 
 ## 8. Team Members and Roles
-- **[Member 1 Name]** – Core classes (`Component`, subclasses), compatibility checks
-- **[Member 2 Name]** – `PartCatalog` search/suggestions, `BuildStorage` file I/O
-- **[Member 3 Name]** – `Main` console UI, input validation, screenshots, documentation
+- Alday, Erick Matthew A. – Core classes (`Component`, subclasses), compatibility checks
+- Bello, Jetli B. – `PartCatalog` search/suggestions, `BuildStorage` file I/O
+- De Ramon, Carl Adrian A. – `Main` console UI, input validation, screenshots, documentation
 
 ## 9. OOP Concepts Demonstrated
 - **Abstraction:** `Component` is an `abstract` class with shared fields and abstract methods (`getCategory()`, `getSpecs()`, `isCompatibleWith(Component)`).
