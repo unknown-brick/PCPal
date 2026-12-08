@@ -69,3 +69,20 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 
 ### TC-05: Compatible Build, Summary & Save/Load
 ![TC-05 Compatible Build and Save/Load](screenshots/TC-05-Compatible-Build/Screenshot%202026-11-30%20215009.png)
+
+## 12. Known Limitations
+* Console-based CLI interface only (no graphical user interface).
+* Relies on a fixed/predefined component catalog rather than live online part pricing or real-time stock feeds.
+* Compatibility rules cover core PC build checks (such as CPU socket, RAM type, case form factor, and wattage/compatibility constraints) rather than every niche edge case or physical clearance measurement.
+* File save/load handles local text/file persistence rather than a full database or multi-user cloud sync.
+
+## 13. Future Improvements
+* Add a graphical user interface (GUI) using JavaFX or Swing.
+* Expand the component catalog and add support for importing/exporting JSON or CSV part lists.
+* Add deeper compatibility checks (such as cooler height vs. case clearance, GPU length, and exact PSU headroom recommendations).
+* Support multiple named saved builds and build comparison.
+
+## 14. Project Contributors
+* **Erick Matthew Alday** ([@kazehxya](https://github.com/kazehxya)) — Project paper, presentation deck (PPT), and presentation flow/planning
+* **Jetli Bello** ([@unknown-brick](https://github.com/unknown-brick)) — Initial concept and PC build compatibility idea (CPU, GPU, and part compatibility rules)
+* **Adrian** ([@Cryptic-Fox-11](https://github.com/Cryptic-Fox-11)) — OOP architecture, compatibility & file I/O verification, test evidence (`TC-01`–`TC-05`), UML diagram, `README.md`, and GitHub release
