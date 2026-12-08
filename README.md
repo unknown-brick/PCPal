@@ -56,7 +56,7 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 ## 11. Sample Screenshots
 
 ### TC-01: Menu & Input Validation
-![TC-01 Menu and Input Validation](screenshots/TC-01-Menu/Screenshot%202026-11-30%20211332.png)
+![TC-01 Menu and Input Validation](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-01-Menu)
 
 ### TC-02: Browse by Category & Replacement Prompt
 ![TC-02 Browse by Category](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-02-Category)
