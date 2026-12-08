@@ -65,7 +65,7 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 ![TC-03 Type Component Name](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-03-Type-Component-Name)
 
 ### TC-04: Incompatible Build Check
-![TC-04 Incompatible Build](screenshots/TC-04-Incompatible-Build/Screenshot%202026-11-30%20213729.png)
+![TC-04 Incompatible Build](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-04-Incompatible-Build)
 
 ### TC-05: Compatible Build, Summary & Save/Load
 ![TC-05 Compatible Build and Save/Load](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-05-Compatible-Build)
