@@ -59,7 +59,7 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 ![TC-01 Menu and Input Validation](screenshots/TC-01-Menu/Screenshot%202026-11-30%20211332.png)
 
 ### TC-02: Browse by Category & Replacement Prompt
-![TC-02 Browse by Category](screenshots/TC-02-Category/Screenshot%202026-11-30%20212130.png)
+![TC-02 Browse by Category](TC-02-Category)
 
 ### TC-03: Type Component Name & Typo Suggestions
 ![TC-03 Type Component Name](screenshots/TC-03-Type-Component-Name/Screenshot%202026-11-30%20213106.png)
