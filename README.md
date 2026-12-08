@@ -84,6 +84,6 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 
 ## 14. Project Contributors
 * **Erick Matthew Alday** ([@kazehxya](https://github.com/kazehxya)) — Project paper, presentation deck (PPT), and presentation flow/planning
-* **Jetli Bello** ([@unknown-brick](https://github.com/unknown-brick)) — Initial concept and PC build compatibility idea (CPU, GPU, and part compatibility rules)
+* **Jetli Bello** ([@unknown-brick](https://github.com/unknown-brick)) — Initial concept and PC build compatibility idea (CPU, GPU, and part compatibility rules), Github release.
 * **Adrian** ([@Cryptic-Fox-11](https://github.com/Cryptic-Fox-11)) — OOP architecture, compatibility & file I/O verification, test evidence (`TC-01`–`TC-05`), UML diagram, `README.md`.
   
