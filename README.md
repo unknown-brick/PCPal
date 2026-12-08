@@ -68,7 +68,7 @@ Choosing compatible PC parts can be confusing and costly for beginners due to so
 ![TC-04 Incompatible Build](screenshots/TC-04-Incompatible-Build/Screenshot%202026-11-30%20213729.png)
 
 ### TC-05: Compatible Build, Summary & Save/Load
-![TC-05 Compatible Build and Save/Load](screenshots/TC-05-Compatible-Build/Screenshot%202026-11-30%20215009.png)
+![TC-05 Compatible Build and Save/Load](https://github.com/unknown-brick/PCPal/tree/Screenshots/TC-05-Compatible-Build)
 
 ## 12. Known Limitations
 * Console-based CLI interface only (no graphical user interface).
